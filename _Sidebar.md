@@ -1,5 +1,5 @@
 * [Home](Home)
 * [New Contributor Onboarding](New-Contributor-Onboarding)
-  * [Domain Summary](Domain-Summary)
   * [Tech Stack](Tech-Stack)
-  * [Required Dependencies](Required-Dependencies)
+  * [Domain Summary](Domain-Summary)
+  * [Environment Setup](Environment-Setup)
