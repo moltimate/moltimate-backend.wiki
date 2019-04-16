@@ -3,3 +3,4 @@
   * [Tech Stack](Tech-Stack)
   * [Domain Summary](Domain-Summary)
   * [Environment Setup](Environment-Setup)
+* [PyMol Design & Implementation Differences](PyMol-Design-&-Implementation-Differences)
