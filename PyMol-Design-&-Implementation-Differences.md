@@ -1,3 +1,5 @@
+Moltimate, as PyMol's spiritual successor, has many similarities, but there are a handful of core differences that were made as design choices by the team during the course of development and consultation with the sponsor.
+
 ## Motif Maker - Custom Tolerance
 In PyMol a motif might need its tolerance increased in order to find all of the given residues in the structure (or decrease it when it was finding a similar but incorrect residue). In Moltimate we no longer allow users to increase or decrease the tolerance for a custom motif, due to the differences in how alignments are processed. 
 
