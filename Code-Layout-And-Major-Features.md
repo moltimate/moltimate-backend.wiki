@@ -16,7 +16,9 @@ Motif Finder is the heart of Moltimate. It's how an active site alignment reques
 Motif Maker is a crucial part of Moltimate which allows users to manually define the active site of an existing PDB protein entry, or for a custom uploaded PDB file. This feature generates a `.motif` file which contains the original protein file (`.pdb`, `.cif`, ...) **and** the residues which make up that protein's active site.
 
 #### Database & Caching
+Motifs are currently stored in a database inside Moltimate. When you are running locally this will be stored in an h2 database, you can find this database in the file `moltimate.mv.db`. For the cloud implementation, we use a cloud mysql database which is common across all running cloud instances of Moltimate. 
 
+In addition to this, we have a two-layer cache implemented for protein structure alignments. The first layer is an in-memory cache. This can be found under the CacheService and is currently only used to store the results of protein structure alignments, which can be costly to recompute otherwise. The cache can be adjusted based on maximum size and a time-based eviction policy. We automatically evict elements of the cache when it gets too big or if the elements have existed in the cache for 24 hours. When an alignment is evicted from the cache, it is placed into a database of alignments. This database acts our second layer of cache. Since we store alignments in this database, it means we never have to compute the same alignment twice. This was implemented in order to improve the speed of alignment calls. Currently, a new alignment which has never been cached takes ~90 seconds to compute on average. A cached alignment in memory usually takes about 0.1 seconds to return on average. An alignment in the database usually takes about 1 second to return on average.
 
 ### Directory Tree
 For compactness, many files have been omitted from this directory tree.
