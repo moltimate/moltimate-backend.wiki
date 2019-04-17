@@ -5,6 +5,7 @@
   * [Environment Setup](Environment-Setup)
   * [Code Layout And Major Features](Code-Layout-And-Major-Features)
   * [Developing](Developing)
+* [Alignment Algorithm](Alignment-Algorithm)
 * Deployments
   * [How To Deploy](How-To-Deploy)
   * [Troubleshooting](Troubleshooting)
