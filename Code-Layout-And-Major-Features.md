@@ -10,10 +10,10 @@ The major features of Moltimate are:
 3. **Database & Caching**
 
 #### Motif Finder
-Motif Finder is the heart of Moltimate. It's how an active site alignment request turns into a list of "good" alignments. This feature is based around an algorithm which takes in a motif and a list of protein PDB ids (sent from the frontend). BioJava is used to fetch the structure objects which represent these proteins. The alignment algorithm then looks at each protein to see if they contain the motif's active site residues in very similar locations.
+Motif Finder is the heart of Moltimate. It's how an active site alignment request turns into a list of "good" alignments. This feature is based around an algorithm which takes in a motif and a list of protein PDB ids (sent from the frontend). BioJava is used to fetch the structure objects which represent these proteins. The alignment algorithm then looks at each protein to see if they contain the motif's active site residues in very similar locations. Any proteins which align well are returned in the results list. A more thorough explanation of the algorithm can be found [here](Alignment-Algorithm).
 
 #### Motif Maker
-
+Motif Maker is a crucial part of Moltimate which allows users to manually define the active site of an existing PDB protein entry, or for a custom uploaded PDB file. This feature generates a `.motif` file which contains the original protein file (`.pdb`, `.cif`, ...) **and** the residues which make up that protein's active site.
 
 #### Database & Caching
 
