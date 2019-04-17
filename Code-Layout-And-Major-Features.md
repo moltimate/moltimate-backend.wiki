@@ -2,6 +2,8 @@
 
 Moltimate's Backend follows a standard Spring Boot directory layout, roughly in accordance with [Apache Maven's Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html). A visual directory tree is available at the bottom of this page.
 
+This backend exposes a REST API which is called by the [moltimate-frontend](https://github.com/moltimate/moltimate-frontend). The API documentation can be viewed [here](http://moltimate.appspot.com/swagger-ui.html).
+
 ### Major Features
 
 ### Directory Tree
