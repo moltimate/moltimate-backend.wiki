@@ -1,4 +1,11 @@
-Moltimate's Backend follows a standard Spring Boot directory layout, roughly in accordance with [Apache Maven's Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html). For compactness, many files have been omitted from this directory tree.
+### Code Layout
+
+Moltimate's Backend follows a standard Spring Boot directory layout, roughly in accordance with [Apache Maven's Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html). A visual directory tree is available at the bottom of this page.
+
+### Major Features
+
+### Directory Tree
+For compactness, many files have been omitted from this directory tree.
 
 ```
 ├── LICENSE (GNU General Public License v2.0)
