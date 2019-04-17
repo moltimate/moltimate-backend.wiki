@@ -3,7 +3,7 @@
   * [Tech Stack](Tech-Stack)
   * [Domain Summary](Domain-Summary)
   * [Environment Setup](Environment-Setup)
-  * [Code Layout And Major Features](Code-Structure-And-Major-Features)
+  * [Code Layout And Major Features](Code-Layout-And-Major-Features)
   * [Developing](Developing)
 * [REST API](http://moltimate.appspot.com/swagger-ui.html)
 * [Manual Regression Tests](Manual-Regression-Tests)
