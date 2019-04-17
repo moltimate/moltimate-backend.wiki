@@ -1,5 +1,5 @@
 * [Home](Home)
-* [New Contributor Onboarding](New-Contributor-Onboarding)
+* New Contributor Onboarding
   * [Tech Stack](Tech-Stack)
   * [Domain Summary](Domain-Summary)
   * [Environment Setup](Environment-Setup)
@@ -7,7 +7,7 @@
   * [Developing](Developing)
 * Deployments
   * [How To Deploy](How-To-Deploy)
-  * [Troubleshooting]
+  * [Troubleshooting](Troubleshooting)
 * [REST API](http://moltimate.appspot.com/swagger-ui.html)
 * [Manual Regression Tests](Manual-Regression-Tests)
 * [PyMol Design & Implementation Differences](PyMol-Design-&-Implementation-Differences)
