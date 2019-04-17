@@ -1,10 +1,9 @@
-Moltimate's Backend follows a standard Spring Boot directory layout, roughly in accordance with [Apache Maven's Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html).
+Moltimate's Backend follows a standard Spring Boot directory layout, roughly in accordance with [Apache Maven's Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html). For compactness, many files have been omitted from this directory tree.
 
 ```
 ├── LICENSE (GNU General Public License v2.0)
 ├── README.md
-├── WEB-INF
-│   └── appengine_web.xml
+├── WEB-INF (GCP App Engine configuration)
 ├── pom.xml
 ├── secrets (contains encrypted GCP credentials for automated deployments)
 └── src
@@ -15,15 +14,12 @@ Moltimate's Backend follows a standard Spring Boot directory layout, roughly in 
     │   │       └── moltimate
     │   │           └── moltimatebackend
     │   │               ├── Application.java
-    │   │               ├── ServletInitializer.java
-    │   │               ├── config
-    │   │               │   ├── DevConfiguration.java
-    │   │               │   └── ProdConfiguration.java
-    │   │               ├── constant
-    │   │               │   └── AminoAcidType.java
+    │   │               ├── config (profile-specific configurations)
+    │   │               ├── constant (global constant values)
     │   │               ├── controller (REST controllers)
     │   │               ├── dto (general dtos)
     │   │               │   └── request (REST request dtos)
+    │   │               │   └── response (REST response dtos)
     │   │               ├── exception (custom exceptions)
     │   │               ├── model (database models)
     │   │               ├── parser (data file parsers)
@@ -32,18 +28,8 @@ Moltimate's Backend follows a standard Spring Boot directory layout, roughly in 
     │   │               ├── util (stateless business logic w/ no database interaction)
     │   │               └── validation (small static validate methods)
     │   └── resources (spring profiles)
-    │       ├── application-dev.yml
-    │       ├── application-prod.yml
-    │       ├── application.yml
-    │       ├── banner.txt
     │       ├── motifdata (version-locked sources of active site data)
-    │       │   ├── csa_curated_data.csv
-    │       │   └── promol_active_sites.csv
     │       └── static (version-locked bundled moltimate-frontend)
-    │           ├── favicon.png
-    │           ├── index.html
-    │           ├── main.css
-    │           └── main.js
     └── test
         └── java
             └── org
