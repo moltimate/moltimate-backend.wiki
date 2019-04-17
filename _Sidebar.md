@@ -3,6 +3,8 @@
   * [Tech Stack](Tech-Stack)
   * [Domain Summary](Domain-Summary)
   * [Environment Setup](Environment-Setup)
+  * [Code Structure & Major Features](Code-Structure-And-Major-Features)
+  * [Developing](Developing)
 * [Manual Regression Tests](Manual-Regression-Tests)
 * [PyMol Design & Implementation Differences](PyMol-Design-&-Implementation-Differences)
 
