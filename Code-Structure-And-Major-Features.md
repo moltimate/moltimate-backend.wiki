@@ -3,7 +3,7 @@ Moltimate's Backend follows a standard Spring Boot directory layout, roughly in 
 ```
 ├── LICENSE (GNU General Public License v2.0)
 ├── README.md
-├── WEB-INF (GCP App Engine configuration)
+├── WEB-INF (GCP App Engine configurations)
 ├── pom.xml
 ├── secrets (contains encrypted GCP credentials for automated deployments)
 └── src
