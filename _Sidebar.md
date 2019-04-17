@@ -5,6 +5,7 @@
   * [Environment Setup](Environment-Setup)
   * [Code Structure & Major Features](Code-Structure-And-Major-Features)
   * [Developing](Developing)
+* [REST API](http://moltimate.appspot.com/swagger-ui.html)
 * [Manual Regression Tests](Manual-Regression-Tests)
 * [PyMol Design & Implementation Differences](PyMol-Design-&-Implementation-Differences)
 
