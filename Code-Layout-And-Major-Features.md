@@ -20,6 +20,18 @@ Motifs are currently stored in a database inside Moltimate. When you are running
 
 In addition to this, we have a two-layer cache implemented for protein structure alignments. The first layer is an in-memory cache. This can be found under the `CacheService` and is currently only used to store the results of protein structure alignments, which can be costly to recompute otherwise. The cache can be adjusted based on maximum size and a time-based eviction policy. We automatically evict elements of the cache when it gets too big or if the elements have existed in the cache for 24 hours. When an alignment is evicted from the cache, it is placed into a database of alignments. This database acts our second layer of cache. Since we store alignments in this database, it means we never have to compute the same alignment twice. This was implemented in order to improve the speed of alignment calls. Currently, a new alignment which has never been cached takes ~90 seconds to compute on average. A cached alignment in memory usually takes about 0.1 seconds to return on average. An alignment in the database usually takes about 1 second to return on average.
 
+### Populating the Database
+Follow these steps to delete and populate the database.
+
+#### Local Database
+1. Delete `moltimate.mv.db`
+2. Run the application locally
+3. Send a GET request to `localhost:8080/tasks/updatemotifs` (done easily with an internet browser)
+4. Look at the logs and wait for the log message `Finished saving # motifs to the database`
+  * You will encounter MANY NullPointerExceptions, and this is known behavior. These motifs fail to save.
+
+#### Cloud Database
+
 ### Directory Tree
 For compactness, many files have been omitted from this directory tree.
 
