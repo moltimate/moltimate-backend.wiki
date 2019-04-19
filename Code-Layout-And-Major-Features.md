@@ -31,6 +31,23 @@ Follow these steps to delete and populate the database.
 4. Look at the logs and wait for the log message `Finished saving # motifs to the database`
 
 #### Cloud Database
+(easy way)
+1. Go to GCP console
+2. Go to SQL
+3. Click `backend-db-sql`
+4. Click `Databases`
+5. Click the trash icon next to the `moltimate` database
+6. Create a new database named moltimate
+7. Send a GET request to `moltimate.appspot.com/tasks/updatemotifs`
+8. Look at the logs and wait for the log message `Finished saving # motifs to the database`
+
+
+(hard way, no down time)
+1. Go to GCP console
+2. Go to SQL
+3. Click `backend-db-sql`
+4. Enter console session to ssh into the database
+5. Use sql commands to delete all tables under `moltimate` except for the ones with h2 names
 
 ### Directory Tree
 For compactness, many files have been omitted from this directory tree.
