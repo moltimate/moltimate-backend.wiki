@@ -1,16 +1,16 @@
 * [Home](Home)
+* [Alignment Algorithm](Alignment-Algorithm)
+* [REST API](http://moltimate.appspot.com/swagger-ui.html)
+* [Manual Regression Tests](Manual-Regression-Tests)
+* Deployments
+  * [How To Deploy](How-To-Deploy)
+  * [Troubleshooting](Troubleshooting)
 * New Contributor Onboarding
   * [Tech Stack](Tech-Stack)
   * [Domain Summary](Domain-Summary)
   * [Environment Setup](Environment-Setup)
   * [Code Layout And Major Features](Code-Layout-And-Major-Features)
   * [Developing](Developing)
-* [Alignment Algorithm](Alignment-Algorithm)
-* Deployments
-  * [How To Deploy](How-To-Deploy)
-  * [Troubleshooting](Troubleshooting)
-* [REST API](http://moltimate.appspot.com/swagger-ui.html)
-* [Manual Regression Tests](Manual-Regression-Tests)
 * [PyMol Design & Implementation Differences](PyMol-Design-&-Implementation-Differences)
 * [Past Developers](Past-Developers)
 
