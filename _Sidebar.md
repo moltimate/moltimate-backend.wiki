@@ -12,5 +12,6 @@
 * [REST API](http://moltimate.appspot.com/swagger-ui.html)
 * [Manual Regression Tests](Manual-Regression-Tests)
 * [PyMol Design & Implementation Differences](PyMol-Design-&-Implementation-Differences)
+* [Past Developers](Past-Developers)
 
 <!--- Keep "PyMol Design & Implementation Differences" at the bottom of this sidebar --->
