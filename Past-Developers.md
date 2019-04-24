@@ -1,4 +1,4 @@
-This page is a central location to include a history of past team members--both students and advisors--which have participated in the success of Moltimate. If a contact email is listed with the individual, then that person is open to the idea of receiving questions after their time on the project has ended.
+This page is a central location to include a history of past team members--both students and advisors--which have participated in the success of Moltimate. If a contact email is listed with the individual, then that person is open to receiving questions after their time on the project has ended.
 
 ## RIT Academic Year 2018-2019
 ### Advisors
