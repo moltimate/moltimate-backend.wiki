@@ -4,7 +4,7 @@ Moltimate is deployed Google Cloud Platform's (GCP) App Engine using a special m
 2. Check out the version of Moltimate you want to deploy
 3. To deploy, run:
 
-        `mvn clean compile appengine:deploy -Pprod`
+        mvn clean compile appengine:deploy -Pprod
 
 This will build and deploy your checked out code using the maven `prod` profile, which pulls in production-specific dependencies and builds a WAR that runs with the respective Spring Boot `prod` profile.
 
