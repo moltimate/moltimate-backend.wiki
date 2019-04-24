@@ -1,2 +1,12 @@
 # How To Deploy
-For Moltimate, we deploy using Google Cloud Platform's (GCP) App Engine. The first thing you'll need to do in order to do this is install GCP. You can install the GCP API using the instructions [here](https://cloud.google.com/sdk/install). After that, you'll have to run some first time setup for the GCP SDK. Once you have completed this, you should be ready to deploy Moltimate to the cloud. We recommend doing this using maven. In order to trigger a deployment using maven, run the following command `mvn clean compile appengine:deploy -Pprod`. This will cause maven to rebuild the project, and deploy to Google App Engine using the 'prod' environment. It is important to deploy using the prod environment because this will ensure the proper dependencies for google cloud will be used and that the deployed system will be using the cloud database rather than a local in-memory database. 
+Moltimate is deployed Google Cloud Platform's (GCP) App Engine using a special maven plugin.
+
+1. Make sure you have [gcloud](https://cloud.google.com/sdk/install) installed and configured first
+2. Check out the version of Moltimate you want to deploy
+3. To deploy, run:
+
+        `mvn clean compile appengine:deploy -Pprod`
+
+This will build and deploy your checked out code using the maven `prod` profile, which pulls in production-specific dependencies and builds a WAR that runs with the respective Spring Boot `prod` profile.
+
+The biggest difference between the `dev` and `prod` profiles is that `dev` uses a fast testing database, H2, and `prod` connects to our production MySQL database hosted on GCP Cloud SQL.
