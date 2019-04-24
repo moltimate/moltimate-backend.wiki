@@ -1,4 +1,3 @@
-# Troubleshooting
 While working with google cloud, we ran into several errors which seemed bizarre and mysterious. Here is a list of strange errors and how to solve them
 
 ## Cloud deployment fails mysteriously with no logs
