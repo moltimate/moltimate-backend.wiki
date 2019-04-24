@@ -1,4 +1,3 @@
-# How To Deploy
 Moltimate is deployed Google Cloud Platform's (GCP) App Engine using a special maven plugin.
 
 1. Make sure you have [gcloud](https://cloud.google.com/sdk/install) installed and configured first
