@@ -5,6 +5,7 @@
 * Deployments
   * [How To Deploy](How-To-Deploy)
   * [Troubleshooting](Troubleshooting)
+* [Adding New Active Site Source](Adding-New-Active-Site-Source)
 * New Contributor Onboarding
   * [Tech Stack](Tech-Stack)
   * [Domain Summary](Domain-Summary)
